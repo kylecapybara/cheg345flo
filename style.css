@@ -1,0 +1,10 @@
+body {
+  text-align: justify;
+}
+
+@media print {
+  nav#TOC {
+    display: block !important;
+    position: static !important;
+  }
+}
